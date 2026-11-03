@@ -1,0 +1,5 @@
+numpy>=1.24
+matplotlib>=3.7
+torch>=2.0       # only for the MLP / self-attention figures (rmt_es/nets.py)
+pytest
+notebook
